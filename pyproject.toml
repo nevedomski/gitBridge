@@ -4,8 +4,8 @@ build-backend = "uv_build"
 
 [project]
 name = "gitbridge"
-version = "1.0.4"
-description = "Synchronize GitHub repositories when git access is blocked"
+version = "1.0.5"
+description = "Sync GitHub repositories over the REST API in proxy-restricted networks"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -99,6 +99,7 @@ target-version = "py311"
 select = ["E", "F", "W", "I", "N", "UP", "B"]
 
 [tool.ruff.format]
+exclude = ["*.md"]
 quote-style = "double"
 indent-style = "space"
 
