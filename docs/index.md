@@ -6,7 +6,7 @@
 ![GitBridge](images/banner.svg)
 </div>
 
-**Synchronize GitHub repositories when direct git access is blocked**
+**Sync GitHub repositories over the REST API in proxy-restricted networks**
 
 [![Python Version](https://img.shields.io/pypi/pyversions/gitbridge)](https://pypi.org/project/gitbridge/)
 [![License](https://img.shields.io/github/license/nevedomski/gitbridge)](license.md)
