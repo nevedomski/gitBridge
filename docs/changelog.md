@@ -12,13 +12,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Reworded the project description and reduced README badges
 - Excluded Markdown files from `ruff format`
 
-## [1.0.5] - 2026-12-22
-
-### Changed
-- Updated locked dependencies to their latest compatible versions
-- Reworded the project description and reduced README badges
-- Excluded Markdown files from `ruff format`
-
 ## [1.0.0] - 2025-08-28
 
 ### 🎉 First Stable Release
