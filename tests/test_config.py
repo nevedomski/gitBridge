@@ -732,7 +732,7 @@ local:
         with open(config_file, "w") as f:
             f.write(yaml_content)
 
-        with patch("gitbridge.config.load_dotenv"):
+        with patch("gitbridge.config.load_dotenv"), patch.dict(os.environ, {}, clear=True):
             config = Config(config_file)
 
         assert config.get("repository.url") == "https://github.com/test/repo"
